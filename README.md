@@ -21,7 +21,7 @@
 
 ### Featured project
 
-#### [InPlay Baseball Analytics](https://github.com/Peloro/InPlay-Baseball-Analytics) · *Founder & Full-Stack Developer (2026 – present)*
+#### [InPlay Baseball Analytics]([https://github.com/Peloro/InPlay-Baseball-Analytics](https://inplaybaseball.vercel.app/#stats)) · *Founder & Full-Stack Developer (2026 – present)*
 
 A multi-tenant SaaS for amateur baseball clubs to score games live and track season statistics. It runs on the web and as an Android app.
 
