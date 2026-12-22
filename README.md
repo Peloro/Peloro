@@ -1,6 +1,6 @@
 <h1 align="center">Pedro Louro Fernandes</h1>
 <p align="center">
-  <b>Full-Stack Developer · Computer Science @ ICMC-USP · Robotics & Data</b>
+  <b>Full-Stack Developer · Computer Science @ ICMC-USP · Robotics, Data & AI</b>
 </p>
 
 <p align="center">
